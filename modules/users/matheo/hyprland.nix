@@ -1,7 +1,8 @@
 { inputs, ... }:
 
 {
-  flake-file.inputs.caelestia-shell.url = "github:caelestia-dots/shell?ref=v2.5.0";
+  # flake-file.inputs.caelestia-shell.url = "github:caelestia-dots/shell?ref=v2.5.0";
+  flake-file.inputs.caelestia-shell.url = "github:caelestia-dots/shell";
 
   den.aspects.matheo.hyprland = {
 
@@ -156,7 +157,8 @@
                   {
                     _args = [
                       "${mod} + SUPER_L"
-                      (lib.generators.mkLuaInline "hl.dsp.global(\"caelestia:launcher\")")
+                      (lib.generators.mkLuaInline ''hl.dsp.global("caelestia:launcher")'')
+                      { release = true; }
                     ];
                   }
 
