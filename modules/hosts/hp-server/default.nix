@@ -10,9 +10,10 @@
       hp-server.caddy
 
       hp-server.services.filebrowser
-      hp-server.services.vaultwarden
-      hp-server.services.ntfy
+      hp-server.services.forgejo
       hp-server.services.immich
+      hp-server.services.ntfy
+      hp-server.services.vaultwarden
     ];
 
     nixos =
@@ -107,6 +108,7 @@
           };
           datasets = {
             "tank/filebrowser".use_template = [ "production" ];
+            "tank/forgejo".use_template = [ "production" ];
             "tank/immich".use_template = [ "production" ];
             "tank/old_data".use_template = [ "production" ];
             "tank/vaultwarden".use_template = [ "production" ];

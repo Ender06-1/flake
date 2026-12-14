@@ -1,0 +1,16 @@
+name: forgejo
+
+services:
+  server:
+    image: codeberg.org/forgejo/forgejo:17.0.3
+    container_name: forgejo
+    environment:
+      - USER_UID=1000
+      - USER_GID=100
+    restart: always
+    volumes:
+      - /srv/tank/forgejo:/data
+      - /etc/localtime:/etc/localtime:ro
+    ports:
+      - 127.0.0.1:8004:3000
+      - 222:22

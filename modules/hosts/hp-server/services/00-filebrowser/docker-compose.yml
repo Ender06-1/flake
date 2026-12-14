@@ -1,7 +1,7 @@
 name: filebrowser
 services:
   filebrowser:
-    image: ghcr.io/gtsteffaniak/filebrowser:stable
+    image: ghcr.io/gtsteffaniak/filebrowser:2.1.0-stable
     volumes:
       - /srv/tank/filebrowser:/mnt/storage
       - /var/stacks/filebrowser:/home/filebrowser/data
