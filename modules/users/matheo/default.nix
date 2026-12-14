@@ -26,6 +26,7 @@
       matheo.git
       matheo.nh
       matheo.podman
+      matheo.docker
 
       matheo.games
       matheo.kitty
