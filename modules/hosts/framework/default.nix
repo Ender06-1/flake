@@ -6,6 +6,7 @@
     includes = with den.aspects; [
       matheo.hyprland
       matheo.games
+      matheo.docker
     ];
 
     nixos =
