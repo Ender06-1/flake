@@ -14,6 +14,8 @@
       hp-server.services.immich
       hp-server.services.ntfy
       hp-server.services.vaultwarden
+
+      hp-server.services.kc
     ];
 
     nixos =

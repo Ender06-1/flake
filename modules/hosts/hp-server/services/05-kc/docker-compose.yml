@@ -1,0 +1,9 @@
+name: kc
+
+services:
+  server:
+    image: forgejo.tailb1bb3f.ts.net/matheba/kc:0.1.0
+    volumes:
+      - /srv/tank/kc:/data
+    ports:
+      - 127.0.0.1:8005:8080
