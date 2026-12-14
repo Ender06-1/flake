@@ -5,7 +5,7 @@
 
   inputs = {
     agenix.url = "github:ryantm/agenix";
-    caelestia-shell.url = "github:caelestia-dots/shell";
+    caelestia-shell.url = "github:caelestia-dots/shell?ref=v2.6.0";
     den.url = "github:denful/den";
     flake-file.url = "github:denful/flake-file";
     flake-parts = {

@@ -1,8 +1,8 @@
 { inputs, ... }:
 
 {
-  # flake-file.inputs.caelestia-shell.url = "github:caelestia-dots/shell?ref=v2.5.0";
-  flake-file.inputs.caelestia-shell.url = "github:caelestia-dots/shell";
+  flake-file.inputs.caelestia-shell.url = "github:caelestia-dots/shell?ref=v2.6.0";
+  # flake-file.inputs.caelestia-shell.url = "github:caelestia-dots/shell";
 
   den.aspects.matheo.hyprland = {
 
